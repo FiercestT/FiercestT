@@ -4,7 +4,7 @@
 
 I've worked on everything from Frontend to Backend, Flip Flops, PCB Traces and VLSI.
 
-**Interests:** Symmetric Cryptography · Embedded C · Communications · PCBs & Signal Integrity
+**Interests:** Applied Cryptography · Embedded C · Communications · PCBs & Signal Integrity
 
 ---
 
