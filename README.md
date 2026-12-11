@@ -9,13 +9,13 @@ I've worked on everything from Frontend to Backend, Flip Flops, PCB Traces and V
 ---
 
 ### 📚 Languages
-C · TypeScript/JavaScript · Verilog & VHDL · Dart · Java · Lua · Python · PHP · SQL
+C · TypeScript · Verilog & VHDL · Dart · Java · Python · Lua · PHP · SQL
 
 ### 🔧 Hardware
 Embedded Systems · PCBs (KiCad, Altium, EasyEDA) · Signal & Power Integrity · RF Design · FPGAs (Altera, Xilinx, Lattice)
 
 ### 💾 Software
-Cryptography · Full-stack Development · Homelab · Mobile (Flutter, Android)
+Cryptography · Full-stack Development · Homelab · Mobile
 
 ### 🎓 Teaching
-TA for Digital Systems · CPU Organization and Architecture
+TA for Digital Systems, as well as CPU Organization and Architecture
